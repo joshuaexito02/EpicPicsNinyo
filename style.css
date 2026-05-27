@@ -1,0 +1,93 @@
+h1 {
+    text-align: center;
+    color: hsl(234, 97%, 50%);
+    font-family: 'Arial', sans-serif;
+}
+.nav ul{
+    background-color: hsl(240, 1%, 26%);
+    list-style-type: none;  
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.nav a{
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 15px;
+    text-align: center;
+    margin: 0px;
+}
+.nav a:hover{
+    background-color: hsl(0, 1%, 54%);
+    border-radius: 50px;
+}
+.nav a:active{
+    background-color: hsl(0, 2%, 26%);
+    border-radius: 50px;
+}
+main{
+    position: relative;
+    top: 50px;
+    text-align: center;
+}
+.contact{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.contact img{
+    border-radius: 20px;
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+}
+.home{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.home img{
+    border-radius: 20px;
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+}
+.services{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.services img{
+    border-radius: 50px;
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+}
+.about{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.about img{
+    border-radius: 50px;
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+}
+.home:hover .home img{
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+.about:hover{
+    transform: scale(1.05);
+    transition: transform 0.5s ease;
+}
